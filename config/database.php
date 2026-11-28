@@ -5,7 +5,7 @@
 // $db_pass = 'Vo57?@g&4';
 $db_host = 'localhost';
 $db_user = 'root';
-$db_pass = '';
+$db_pass = '1234';
 $db_name = 'chmsu_bao';
 
 // Create connection
